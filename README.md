@@ -1,5 +1,13 @@
 # DCF Model — Phase 1 / 1B: Data Connectivity
 
+## Screenshots
+
+![Tiger Capital cost-of-capital studio, light theme](docs/screenshots/tiger-capital-light.png)
+
+![Tiger Capital cost-of-capital studio, dark theme](docs/screenshots/tiger-capital-dark.png)
+
+*The Tiger Capital dashboard in light and dark themes, shown in `--preview` mode (no WRDS sign-in, so no results are filled in yet).*
+
 ## Tiger Capital: notebook cost-of-capital dashboard
 
 The standalone `capital_app.py` launcher adds the requested front end for
